@@ -24,4 +24,4 @@ from .pyidh import (
     idh_array_value_t,
 )
 
-__version__ = "26.11.0"
+__version__ = "26.12.0"
